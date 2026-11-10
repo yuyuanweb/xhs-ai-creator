@@ -16,7 +16,8 @@
     "start": "pnpm --filter @rcs/server start",
     "typecheck": "pnpm -r typecheck",
     "db:push": "pnpm --filter @rcs/server db:push",
-    "db:studio": "pnpm --filter @rcs/server db:studio"
+    "db:studio": "pnpm --filter @rcs/server db:studio",
+    "demo:seed": "node scripts/seed-demo.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.3"
